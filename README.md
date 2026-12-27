@@ -30,7 +30,7 @@
 
 <div align="center">
 
-<img width="1194" height="740" alt="image" src="https://github.com/user-attachments/assets/d181db9c-38ca-435e-a77c-36c5e4809db3" />
+<img width="1194" height="740" alt="Instagram Android SSL pinning bypass — HTTPS traffic intercepted in cleartext (v458.0.0.58.163)" src="https://github.com/user-attachments/assets/d181db9c-38ca-435e-a77c-36c5e4809db3" />
 
 > Live capture — Instagram Android HTTPS traffic intercepted in cleartext. **v458.0.0.58.163**.
 
